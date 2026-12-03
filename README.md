@@ -2,7 +2,7 @@
 
 Jednoduchý CAD v češtině pro 3D tisk.
 
-**[⬇ Stáhnout instalátor (Skyqube-Setup.exe)](https://github.com/payspany/Skyqube-install/raw/main/Skyqube-Setup.exe)**
+**[⬇ Stáhnout nejnovější instalátor](https://github.com/payspany/Skyqube-install/releases/latest)**
 
 Instalátor je malý a zbytek programu si při instalaci stáhne z [Releases](https://github.com/payspany/Skyqube-install/releases) tohoto repozitáře.
 
